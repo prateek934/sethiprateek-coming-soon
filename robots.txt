@@ -1,0 +1,5 @@
+# Everyone may read this site, search engines and AI alike
+User-agent: *
+Allow: /
+
+Sitemap: https://sethiprateek.com/sitemap.xml
